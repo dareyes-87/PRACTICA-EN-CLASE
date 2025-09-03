@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Media y aprobado</title>
+  </head>
+  <body>
+    <script>
+      let n1 = parseFloat(prompt("Nota 1", "0"));
+      let n2 = parseFloat(prompt("Nota 2", "0"));
+      let n3 = parseFloat(prompt("Nota 3", "0"));
+      let media = (n1 + n2 + n3) / 3;
+      let estado = media >= 5 ? "Aprobado" : "Suspendido";
+      document.write(`<h3>Media: ${media.toFixed(2)} => ${estado}</h3>`);
+    </script>
+  </body>
+</html>

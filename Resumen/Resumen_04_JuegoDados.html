@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Resumen 4 - Juego dados</title>
+  </head>
+  <body>
+    <script>
+      let dinero = 50;
+      while (dinero > 0 && dinero < 200) {
+        let numero = parseInt(
+          prompt("A qué número (1-6) quieres apostar?", "1"),
+          10
+        );
+        let apuesta = parseInt(prompt("Cantidad a apostar:", "10"), 10);
+        if (
+          isNaN(numero) ||
+          isNaN(apuesta) ||
+          numero < 1 ||
+          numero > 6 ||
+          apuesta <= 0
+        ) {
+          alert("Datos inválidos");
+          break;
+        }
+        let dado = Math.floor(Math.random() * 6) + 1;
+        document.write(`Ha salido el número: ${dado}<br>`);
+        if (numero === dado) {
+          dinero += apuesta * 2;
+          alert(`Has ganado. Dinero: ${dinero}`);
+        } else {
+          dinero -= apuesta;
+          alert(`Has perdido ${apuesta}. Dinero: ${dinero}`);
+        }
+      }
+      if (dinero <= 0) alert("Game over");
+      if (dinero >= 200) alert("Has ganado el juego");
+    </script>
+  </body>
+</html>

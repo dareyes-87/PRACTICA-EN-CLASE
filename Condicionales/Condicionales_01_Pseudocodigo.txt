@@ -1,0 +1,9 @@
+ALGORITMO MayorDeDos
+    LEER num1
+    LEER num2
+    SI num1 > num2 ENTONCES
+        ESCRIBIR "El mayor es el número ", num1
+    SINO
+        ESCRIBIR "El mayor es el número ", num2
+    FIN SI
+FIN ALGORITMO

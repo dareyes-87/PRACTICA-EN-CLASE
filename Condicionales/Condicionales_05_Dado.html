@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Juego del dado</title>
+  </head>
+  <body>
+    <p id="salida"></p>
+    <script>
+      let suerte = Math.random() * 6;
+      let dado = Math.floor(suerte) + 1;
+      let salida = document.getElementById("salida");
+      salida.innerHTML =
+        dado > 3
+          ? `Has ganado, ha salido el número ${dado}`
+          : `Lo siento, ha salido el número ${dado}`;
+    </script>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Forms 3 - eval</title>
+    <script>
+      function calcula() {
+        document.datos.respuesta.value = eval(document.datos.entrada.value);
+      }
+    </script>
+  </head>
+  <body>
+    <form name="datos">
+      Escribe una fórmula (ej: (2+3)*10)
+      <input type="text" size="20" name="entrada" />
+      <input type="button" value="Ejecuta" onclick="calcula()" /><br /><br />
+      Respuesta: <input type="text" size="20" name="respuesta" /><br /><br />
+      <input type="reset" value="Reset" />
+    </form>
+    <!-- Nota: eval puede ser peligroso; usar solo con entradas confiables. -->
+  </body>
+</html>

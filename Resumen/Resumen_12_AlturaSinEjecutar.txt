@@ -1,0 +1,3 @@
+Si se introduce 178:
+- 178 no es > 180, así que el primer 'if' no se cumple.
+- 178 >= 140, por lo tanto el resultado sería "Altura media".

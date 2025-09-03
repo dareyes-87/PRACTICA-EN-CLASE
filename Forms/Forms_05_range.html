@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Forms 5 - Range</title>
+    <script>
+      function ProcesaDatos() {
+        let v = document.getElementById("RangoValor").value;
+        document.getElementById("resultado").textContent = v;
+      }
+    </script>
+  </head>
+  <body>
+    <h3>Entrada de datos por 'Slide'</h3>
+    <input
+      type="range"
+      id="RangoValor"
+      value="50"
+      min="0"
+      max="100"
+      oninput="ProcesaDatos()"
+    />
+    <p id="resultado">50</p>
+  </body>
+</html>

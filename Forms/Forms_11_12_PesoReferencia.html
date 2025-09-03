@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Peso de referencia</title>
+    <script>
+      function pesoreferencia() {
+        let altura = parseInt(document.f.altura.value, 10);
+        let edad = parseInt(document.f.edad.value, 10);
+        let sexo = (document.f.sexo.value || "").trim().toUpperCase();
+        if (isNaN(altura) || isNaN(edad) || !sexo)
+          return alert("Datos inválidos");
+        let pesoRef = 50 + ((altura - 150) / 4) * 3 + (edad - 20) / 4;
+        if (sexo === "M") pesoRef *= 0.9;
+        document.getElementById("resultado").textContent =
+          pesoRef.toFixed(1) + " kg";
+      }
+    </script>
+  </head>
+  <body>
+    <form name="f">
+      Altura (cm): <input name="altura" size="6" /><br /><br />
+      Edad: <input name="edad" size="6" /><br /><br />
+      Sexo (H/M/O): <input name="sexo" size="2" /><br /><br />
+      <button type="button" onclick="pesoreferencia()">Calcular</button>
+    </form>
+    <p>El peso aproximado de referencia es: <span id="resultado"></span></p>
+  </body>
+</html>

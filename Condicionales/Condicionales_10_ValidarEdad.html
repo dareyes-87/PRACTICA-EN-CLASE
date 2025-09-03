@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Validar edad</title>
+  </head>
+  <body>
+    <script>
+      let edad = parseInt(prompt("Edad (1..120)", "0"), 10);
+      if (isNaN(edad) || edad < 1 || edad > 120) {
+        alert("Edad inválida");
+      } else {
+        document.write(
+          edad > 18 ? "Sí tiene permiso de acceso" : "No tiene permiso"
+        );
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Forms 2 - 10%</title>
+    <script>
+      function calcula() {
+        let v = parseFloat(document.f.entrada.value);
+        if (isNaN(v)) return alert("Ingrese un número");
+        document.getElementById("salida").textContent = (v * 0.1).toFixed(2);
+      }
+    </script>
+  </head>
+  <body>
+    <form name="f">
+      Valor: <input type="text" name="entrada" />
+      <button type="button" onclick="calcula()">Calcular 10%</button>
+    </form>
+    Resultado: <span id="salida"></span>
+  </body>
+</html>

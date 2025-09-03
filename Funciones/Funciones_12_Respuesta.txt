@@ -1,0 +1,2 @@
+En el ejercicio original, 'z' es una variable local dentro de la función f(); no es accesible fuera.
+Para mostrarla, hay que devolverla (return z) y capturar el resultado en una variable del ámbito global.

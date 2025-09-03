@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Validar mes 1..12</title>
+  </head>
+  <body>
+    <script>
+      let mes;
+      do {
+        mes = parseInt(prompt("Mes (1..12):", ""), 10);
+      } while (isNaN(mes) || mes < 1 || mes > 12);
+      document.write(`Mes válido: ${mes}`);
+    </script>
+  </body>
+</html>

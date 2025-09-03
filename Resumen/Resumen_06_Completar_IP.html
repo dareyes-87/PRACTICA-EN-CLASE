@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Resumen 6 - Clase IP</title>
+  </head>
+  <body>
+    <script>
+      function getClass(i) {
+        if (i >= 240) return alert("Clase E");
+        else if (i >= 224) return alert("Clase D");
+        else if (i >= 192) return alert("Clase C");
+        else if (i >= 128) return alert("Clase B");
+        else return alert("Clase A");
+      }
+      function getOctal() {
+        var txt = document.getElementById("octal1");
+        var o1 = parseInt(txt.value, 10);
+        getClass(o1);
+      }
+    </script>
+    <h2>Calculadora Clase IP</h2>
+    <h3>Introducir 8 bits en el primer campo.</h3>
+    <input type="text" id="octal1" />
+    <input type="button" value="Obtener Clase" onclick="getOctal()" />
+  </body>
+</html>

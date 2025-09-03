@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Control de valores</title>
+  </head>
+  <body>
+    <script>
+      let num = 1;
+      while (num < 10) {
+        let dato = prompt("Introduce número menor que 10:", "");
+        num = parseInt(dato, 10);
+        document.write(`${num}<br>`);
+      }
+      document.write("Fin del programa");
+    </script>
+  </body>
+</html>

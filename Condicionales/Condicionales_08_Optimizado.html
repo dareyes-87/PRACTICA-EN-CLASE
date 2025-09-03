@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Descuentos Ford (optimizado)</title>
+  </head>
+  <body>
+    <script>
+      let marca = prompt("Marca?", "").toLowerCase().trim();
+      let modelo = prompt("Modelo?", "").toLowerCase().trim();
+      let descuento = 0;
+      if (marca === "ford") {
+        descuento = modelo === "fiesta" ? 5 : modelo === "focus" ? 10 : 0;
+      }
+      document.write(`<h3>Su descuento es ${descuento}%</h3>`);
+    </script>
+  </body>
+</html>

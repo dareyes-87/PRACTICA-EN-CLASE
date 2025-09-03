@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Agencia de viajes</title>
+  </head>
+  <body>
+    <script>
+      let origen = prompt("Origen?", "").toLowerCase().trim();
+      let destino = prompt("Destino?", "").toLowerCase().trim();
+      let desc = 0;
+      if (origen === "palma") {
+        if (destino === "barcelona") desc = 5;
+        else if (destino === "madrid") desc = 10;
+        else if (destino === "valencia") desc = 15;
+      }
+      document.write(`<h3>Descuento: ${desc}%</h3>`);
+    </script>
+  </body>
+</html>

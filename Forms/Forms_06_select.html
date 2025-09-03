@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Forms 6 - Lista</title>
+    <script>
+      function calcula() {
+        let numero = parseFloat(document.fdatos.entrada.value);
+        let sel = document.getElementById("lista");
+        let valor = parseFloat(sel.options[sel.selectedIndex].value);
+        if (isNaN(numero)) return alert("Ingrese número");
+        document.getElementById("salida").textContent = numero * valor;
+      }
+    </script>
+  </head>
+  <body>
+    <form name="fdatos">
+      Introduce número: <input type="text" size="10" name="entrada" />
+      <b> X </b>
+      <select id="lista" onchange="calcula()">
+        <option value="1" selected>uno</option>
+        <option value="2">dos</option>
+        <option value="3">tres</option>
+        <option value="4">cuatro</option>
+      </select>
+    </form>
+    <div id="salida"></div>
+  </body>
+</html>

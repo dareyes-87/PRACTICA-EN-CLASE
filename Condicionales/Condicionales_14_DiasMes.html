@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Días del mes</title>
+  </head>
+  <body>
+    <script>
+      let mes = parseInt(
+        prompt("Introduzca el número del mes (1-12):", ""),
+        10
+      );
+      if (isNaN(mes) || mes < 1 || mes > 12) {
+        document.write("Mes inválido");
+      } else {
+        let dias = [
+          31,
+          new Date().getFullYear() % 4 === 0 &&
+          (new Date().getFullYear() % 100 !== 0 ||
+            new Date().getFullYear() % 400 === 0)
+            ? 29
+            : 28,
+          31,
+          30,
+          31,
+          30,
+          31,
+          31,
+          30,
+          31,
+          30,
+          31,
+        ][mes - 1];
+        document.write(`Este mes tiene ${dias} días.`);
+      }
+    </script>
+  </body>
+</html>

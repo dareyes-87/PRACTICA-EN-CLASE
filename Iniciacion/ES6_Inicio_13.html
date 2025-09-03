@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>ES6 Inicio 13</title>
+  </head>
+  <body>
+    <script>
+      // Versión corregida para ver el último document.write: usar var para 'num' o mover fuera del bloque
+      var contador = 1,
+        num = 0;
+      while (contador < 5) {
+        let dato = prompt("Introduce número del 1 al 10:", "");
+        num = parseInt(dato, 10);
+        document.write(`El número introducido es ${num}<br>`);
+        document.write(`El contador es ${contador}<br>`);
+        contador++;
+      }
+      document.write(`<br><h2>Fin del programa</h2>`);
+      document.write(`<br>Último número introducido es ${num}`);
+    </script>
+  </body>
+</html>

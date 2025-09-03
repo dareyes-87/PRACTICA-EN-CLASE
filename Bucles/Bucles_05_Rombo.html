@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Bucles 5 - Rombo</title>
+  </head>
+  <body>
+    <script>
+      let n = parseInt(prompt("Tamaño (altura mitad del rombo):", "5"), 10);
+      // parte superior
+      for (let fila = 1; fila <= n; fila++) {
+        for (let e = n - fila; e > 0; e--) document.write("&nbsp;&nbsp;");
+        for (let k = 1; k < 2 * fila; k++) document.write("*");
+        document.write("<br>");
+      }
+      // parte inferior
+      for (let fila = n - 1; fila >= 1; fila--) {
+        for (let e = n - fila; e > 0; e--) document.write("&nbsp;&nbsp;");
+        for (let k = 1; k < 2 * fila; k++) document.write("*");
+        document.write("<br>");
+      }
+    </script>
+  </body>
+</html>

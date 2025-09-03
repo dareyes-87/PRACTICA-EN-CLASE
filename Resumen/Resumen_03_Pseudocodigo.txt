@@ -1,0 +1,7 @@
+ALGORITMO ClasificarNumero
+    LEER n
+    SI 1 <= n <= 127 ENTONCES ESCRIBIR "Tipo A"
+    SINO SI 128 <= n <= 191 ENTONCES ESCRIBIR "Tipo B"
+    SINO SI 192 <= n <= 223 ENTONCES ESCRIBIR "Tipo C"
+    SINO ESCRIBIR "Fuera de rango"
+FIN

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Resumen 8 - Adivina</title>
+  </head>
+  <body>
+    <script>
+      const secreto = Math.floor(Math.random() * 100) + 1;
+      let intentos = 0,
+        ok = false;
+      while (intentos < 10) {
+        let n = parseInt(prompt("Adivina (1..100)", "50"), 10);
+        if (isNaN(n)) continue;
+        intentos++;
+        if (n === secreto) {
+          alert(`¡Correcto en ${intentos} intentos!`);
+          ok = true;
+          break;
+        } else if (n < secreto) alert("Es mayor");
+        else alert("Es menor");
+      }
+      if (!ok) alert(`No acertaste. Era ${secreto}`);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Portal FP optimizado</title>
+  </head>
+  <body>
+    <script>
+      let esFP = prompt("¿Eres de FP? (S/N)", "S").toUpperCase() === "S";
+      let edad = parseInt(prompt("Edad", "0"), 10);
+      let msg = "Acceso denegado";
+      if (esFP) {
+        msg = edad > 18 ? "Bienvenid@" : "Acceso denegado";
+      }
+      document.write(msg);
+    </script>
+  </body>
+</html>

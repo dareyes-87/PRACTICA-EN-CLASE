@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Resumen 2</title>
+  </head>
+  <body>
+    <script>
+      let n1 = parseFloat(prompt("Nota 1", "0"));
+      let n2 = parseFloat(prompt("Nota 2", "0"));
+      let n3 = parseFloat(prompt("Nota 3", "0"));
+      let m = (n1 + n2 + n3) / 3,
+        palabra = "";
+      if (m > 8) palabra = "Excelente";
+      else if (m >= 7) palabra = "Notable";
+      else if (m >= 6) palabra = "Bien";
+      else if (m >= 5) palabra = "Aprobado";
+      else palabra = "Suspendido";
+      document.write(`La nota final es ${m.toFixed(2)} y eso es ${palabra}`);
+    </script>
+  </body>
+</html>

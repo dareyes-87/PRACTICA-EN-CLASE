@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Forms 13 - Juego Apuestas</title>
+    <script>
+      function inic() {
+        document.game.dinero.value = 100;
+        document.game.res.value = "";
+        document.game.dado.value = "";
+      }
+      function calc() {
+        let Din = parseInt(document.game.dinero.value, 10);
+        let Num = parseInt(document.game.num.value, 10);
+        let Apu = parseInt(document.game.apuesta.value, 10);
+        if (
+          isNaN(Din) ||
+          isNaN(Num) ||
+          isNaN(Apu) ||
+          Num < 1 ||
+          Num > 6 ||
+          Apu <= 0
+        )
+          return alert("Datos inválidos");
+        let dado = Math.floor(Math.random() * 6) + 1;
+        document.game.dado.value = dado;
+        if (Din <= 0) return alert("Has perdido todo tu dinero!");
+        if (Num === dado) {
+          document.game.res.value = "Has ganado! " + Apu * 2;
+          Din = Din + Apu * 2;
+        } else {
+          document.game.res.value = "Has perdido! " + Apu;
+          Din = Din - Apu;
+        }
+        document.game.dinero.value = Din;
+      }
+    </script>
+  </head>
+  <body onload="inic()">
+    <h1 align="center">JUEGO APUESTAS</h1>
+    <form name="game">
+      <div align="center">
+        Dinero: <input type="text" name="dinero" size="5" /> &nbsp;&nbsp; Número
+        del dado: <input type="text" name="dado" size="5" readonly />
+        <br /><br />
+        Introduzca un número del 1 al 6:
+        <input type="text" name="num" size="5" /> <br /><br />
+        Introduzca su apuesta: <input type="text" name="apuesta" size="5" />
+        <br /><br />
+        <input type="button" name="play" value="Jugar" onClick="calc()" />
+        <input type="button" name="Start" value="Start" onClick="inic()" />
+        <br /><br />
+        <input type="text" name="res" size="15" readonly />
+      </div>
+    </form>
+  </body>
+</html>

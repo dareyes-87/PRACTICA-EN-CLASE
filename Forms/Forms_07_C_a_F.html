@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Forms 7 - C a F</title>
+    <script>
+      function cToF() {
+        let c = parseFloat(document.f.c.value);
+        if (isNaN(c)) return alert("Ingrese °C");
+        document.getElementById("out").textContent =
+          (c * 1.8 + 32).toFixed(2) + " °F";
+      }
+    </script>
+  </head>
+  <body>
+    <form name="f">
+      °C: <input type="text" name="c" />
+      <button type="button" onclick="cToF()">Convertir</button>
+    </form>
+    Resultado: <span id="out"></span>
+  </body>
+</html>

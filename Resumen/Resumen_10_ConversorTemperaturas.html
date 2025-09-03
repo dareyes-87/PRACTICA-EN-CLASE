@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Resumen 10 - Conversor</title>
+  </head>
+  <body>
+    <input id="tempEntrada" placeholder="Temperatura" />
+    <button onclick="toFahrenheit()">Pasar a Fahrenheit</button>
+    <button onclick="toCelsius()">Pasar a Celsius</button>
+    <div id="Zona1"></div>
+    <div id="Zona2"></div>
+    <div id="Zona3"></div>
+    <script>
+      function EntraData() {
+        let txt = document.getElementById("tempEntrada");
+        return parseFloat(txt.value);
+      }
+      function EscriuData(nomZona, text) {
+        document.getElementById(nomZona).innerHTML = text;
+      }
+      function FraseRelativa(temperatura) {
+        let cadena = "-";
+        if (temperatura >= 14 && temperatura < 32) cadena = "Temperatura baja";
+        if (temperatura >= 32 && temperatura < 68)
+          cadena = "Temperatura adecuada";
+        if (temperatura >= 68 && temperatura <= 96) cadena = "Temperatura alta";
+        if (cadena == "-") cadena = "Temperatura desconocida";
+        EscriuData("Zona2", cadena);
+      }
+      function toFahrenheit() {
+        let t = EntraData();
+        let f = 1.8 * t + 32;
+        EscriuData("Zona1", f + " ºF");
+        FraseRelativa(f);
+      }
+      function toCelsius() {
+        let t = EntraData();
+        let c = (t - 32) / 1.8;
+        EscriuData("Zona1", c + " ºC");
+        FraseRelativa(t);
+      }
+    </script>
+  </body>
+</html>
